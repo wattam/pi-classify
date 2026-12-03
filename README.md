@@ -2,13 +2,13 @@
 
 Adds the `classify` tool to Pi. It sends batched questions to an OpenRouter classifier model.
 
-The extension embeds no API key. It resolves the model through `ctx.modelRegistry.findOfType("classifier", "openrouter", <id>)` and calls `ctx.modelRegistry.classify()`, so the session's `/login openrouter` credential is used.
+The extension uses Pi's built-in OpenRouter provider. It resolves the model through `ctx.modelRegistry.findOfType("classifier", "openrouter", <id>)` and calls `ctx.modelRegistry.classify()`. Pi handles authentication.
 
 ## Requirements
 
 - Linux. The tool does not register on other operating systems.
-- Pi 1.6.1 (verified).
-- An OpenRouter credential: run `/login openrouter` in Pi.
+- Pi (verified with 1.8.0).
+- An OpenRouter credential: run `/login openrouter` in Pi or set `OPENROUTER_API_KEY`.
 
 ## Install
 
@@ -16,7 +16,7 @@ The extension embeds no API key. It resolves the model through `ctx.modelRegistr
 pi install git:github.com/Wattam/pi-classify
 ```
 
-Pi supplies the host dependencies. Pi 1.6.1 bundles TypeBox 1.3.27. The extension also passes its checks with TypeBox 1.4.7.
+Pi supplies the host dependencies. Pi 1.8.0 bundles TypeBox 1.3.27. The unit tests also pass with TypeBox 1.4.7.
 
 ## Configuration
 
