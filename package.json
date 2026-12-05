@@ -3,7 +3,7 @@
     "version": "0.1.0",
     "description": "Batch OpenRouter classifier questions as a Pi tool.",
     "type": "module",
-    "license": "0BSD",
+    "license": "MIT",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/Wattam/pi-classify.git"
