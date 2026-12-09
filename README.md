@@ -7,7 +7,7 @@ The extension uses Pi's built-in OpenRouter provider. It resolves the model thro
 ## Requirements
 
 - Linux. The tool does not register on other operating systems.
-- Pi (verified with 1.8.0).
+- Pi (verified with 1.9.0).
 - An OpenRouter credential: run `/login openrouter` in Pi or set `OPENROUTER_API_KEY`.
 
 ## Install
@@ -16,7 +16,7 @@ The extension uses Pi's built-in OpenRouter provider. It resolves the model thro
 pi install git:github.com/Wattam/pi-classify
 ```
 
-Pi supplies the host dependencies. Pi 1.8.0 bundles TypeBox 1.3.27. The unit tests also pass with TypeBox 1.4.7.
+Pi supplies the host dependencies. Pi 1.9.0 bundles TypeBox 1.3.27. The unit tests also pass with TypeBox 1.4.8.
 
 ## Configuration
 
