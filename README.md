@@ -16,7 +16,7 @@ The extension uses Pi's built-in OpenRouter provider. It resolves the model thro
 pi install git:github.com/Wattam/pi-classify
 ```
 
-Pi supplies the host dependencies. Pi 1.10.0 bundles TypeBox 1.3.27. The unit tests also pass with TypeBox 1.4.8.
+Pi supplies the host dependencies. Pi 1.10.0 bundles TypeBox 1.3.27. The unit tests also pass with TypeBox 1.4.10.
 
 ## Configuration
 
