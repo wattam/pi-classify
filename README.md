@@ -43,6 +43,7 @@ The structured output is also mirrored in `details.results`: the TUI passes only
 
 - Validation runs before any provider call: the batch budget, nonempty question maps, and the per-type `criteria` shape. A single invalid request makes the whole call throw and reaches no provider.
 - Requests run through a pool of at most 4 concurrent `classify()` calls; input order is preserved.
+- The tool uses `executionMode: "sequential"`. When a message includes a `classify` call, Pi runs all of that message's tool calls one at a time.
 - The abort signal is the `execute()` signal, falling back to `ctx.signal`.
 - The tool row is rendered like codemode's: the call lists one line per question with its type and labels (a `bool` question lists its `true` and `false` meanings, in that order), the result lists one line per answer, and the footer names the model, the failure count when any request failed, and the timing in the host's format (`4.2s`, `1m 35s`, `2h 3m 4s`). The row starts its own clock when execution starts, so a running batch shows a ticking `Elapsed 4.2s` and a final one shows `Took 4.2s`, from the recorded duration when the host has one and from that clock otherwise. Collapsed rows cap the content at 8 wrapped lines and add a ninth line naming the expand key; expanded rows add instructions, the state keys of each request, and per-label probabilities.
 - Any non-`stop` stop reason becomes a failure entry carrying the provider message, or `Classify error (<stopReason>)` when the provider sent none.

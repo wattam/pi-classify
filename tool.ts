@@ -212,6 +212,7 @@ export function registerClassify(pi: ExtensionAPI, warn: (message: string) => vo
         name: "classify",
         label: "Classify",
         description: DESCRIPTION,
+        executionMode: "sequential",
         promptSnippet:
             "Classifier decisions over OpenRouter. Batch 1-20 {state, questions} requests; all evidence goes in state.",
         promptGuidelines: [
