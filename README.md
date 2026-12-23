@@ -59,7 +59,7 @@ The tool also registers a prompt snippet and prompt guidelines, so the system pr
 | `index.ts`                 | Linux-only extension entry point                                                                |
 | `tool.ts`                  | Schemas, result and details types, validation, model resolution, concurrency pool, registration |
 | `renderer.ts`              | `renderCall`/`renderResult` for the TUI tool row and HTML exports                               |
-| `scripts/link-host.mjs`    | Symlinks the host peer packages from the installed Pi release                                   |
+| `scripts/link-host.ts`     | Symlinks the host peer packages from the installed Pi release                                   |
 | `test/fixtures/harness.ts` | Stubbed `ExtensionAPI` and model registry, request builders, result helpers                     |
 | `test/unit/*.test.ts`      | Registration, configuration, validation, execution, and rendering tests                         |
 
